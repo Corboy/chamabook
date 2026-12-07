@@ -68,28 +68,28 @@ Katika vikundi vingi vya kijamii, fedha bado zinarekodiwa kwenye madaftari ya ka
 ## 💻 Jinsi ya Kuanza (Quick Start)
 
 ### Mahitaji (Prerequisites)
-* Hakikisha umesakinisha **Node.js 22.0.0 au zaidi** kwenye kompyuta yako:
+* Hakikisha umesakinisha **Node.js 22.13 au mpya zaidi** kwenye kompyuta yako:
   ```bash
   node --version
   ```
 
 ### Kuendesha Mfumo
-```bash
-# 1. Ingia kwenye folda ya mradi
-cd outputs/chamabook-app
 
-# 2. Anzisha seva ya Node.js
+Kutoka kwenye terminal, clone repo hii na uendeshe amri kwenye mzizi wake. Hakuna `npm install` inayohitajika.
+
+```sh
+git clone https://github.com/Corboy/chamabook.git
+cd chamabook
 node server.js
-
-# 3. Fungua kivinjari chako
-# Tembelea: http://localhost:8000
 ```
+
+Fungua http://localhost:8000. Ikiwa una checkout tayari, anzia `node server.js`. Usifungue nakala hii ya majaribio kwa umma wala kutumia taarifa halisi za wanachama kabla ya kukagua ufikiaji na backups.
 
 ### Uhakiki wa Database (Database Health Check)
 ```bash
 node verify.js
 ```
-*Hii itakagua majedwali 8 ya SQLite (`groups`, `plans`, `members`, `loans`, `transactions`, `fines`, `welfare_grants`, `meetings`) na kuthibitisha rekodi zote zipo salama.*
+*Hii itakagua majedwali 8 ya SQLite (`groups`, `plans`, `members`, `loans`, `transactions`, `fines`, `welfare_grants`, `meetings`) na kuonyesha hali ya data. Hiki si kipimo kamili cha usalama.*
 
 ---
 
